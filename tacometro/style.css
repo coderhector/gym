@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: #0f0f0f;
+  text-transform: uppercase;/*si hay texto bajo, lo hace altas*/
+
+}
+
+h1 {
+  text-align: center;
+  color: #eeeeee;
+}
+
+.base {
+  margin-top: 2em;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  overflow: hidden;
+  -webkit-flex-wrap: wrap;
+      -ms-flex-wrap: wrap;
+          flex-wrap: wrap;
+}
+.temperatura {
+  margin: auto;
+  position: relative;
+}
+.temperatura,
+.temperatura:before,
+.temperatura:after {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+.temperatura:before,
+.temperatura:after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+.temperatura:before {
+  padding: .5em;
+  line-height: 140px;
+  font-size: 2rem;
+  font-weight: bold;
+}
+.temperatura:after {
+  font-size: .8rem;
+  font-weight: normal;
+  line-height: 230px;
+}
+.html {
+  background: -webkit-linear-gradient(90deg, #fffc00 50%, rgba(231, 225, 231, 0.3)50%);
+  background: linear-gradient(0deg, #fffc00 50%, rgba(231, 225, 231, 0.3)50%);
+  -webkit-transform: rotate(72deg);
+  -ms-transform: rotate(72deg);
+  transform: rotate(72deg);
+}
+.html:before,
+.html:after {
+  color:#fffc00;
+}
+.html:before {
+  background: #0f0f0f content-box;
+  -webkit-transform: rotate(-72deg);
+  -ms-transform: rotate(-72deg);
+  transform: rotate(-72deg);
+  content: "50%";
+}
+.html:after {
+  background: -webkit-linear-gradient(transparent 50%, #0f0f0f 50%);
+  background: linear-gradient(transparent 50%, #0f0f0f 50%);
+  content: "temp";
+  -webkit-transform: rotate(-72deg) scale(1.1);
+  -ms-transform: rotate(-72deg) scale(1.1);
+  transform: rotate(-72deg) scale(1.1);
+}
